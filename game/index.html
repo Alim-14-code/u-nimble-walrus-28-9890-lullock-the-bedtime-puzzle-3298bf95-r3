@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullaby Box — wind the music box to sleep</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b1026;
+    height: 100%;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    touch-action: none;
+    cursor: grab;
+  }
+  #stage.dragging { cursor: grabbing; }
+  #hint {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 14px;
+    text-align: center;
+    color: #cbb98a;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    opacity: 0.75;
+    pointer-events: none;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<div id="hint">drag the brass cylinder &middot; or use &larr; &rarr; keys &middot; line the glowing pins up with the comb</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
